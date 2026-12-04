@@ -1,0 +1,13 @@
+{"folder":"w49hoje","items":[
+{"id":"1204-feed","kind":"post","slides":[
+ {"layout":"foto","img":"foto-empreendedora","tag":"Social media","title":"Instagram parado [[afasta cliente.]]","text":"E você nem percebe. Arrasta e veja por quê."},
+ {"num":"01","icon":"insta","title":"Ele abre seu perfil e [[o último post é de meses atrás.]]","text":"A dúvida aparece na hora: **será que ainda funciona?**"},
+ {"layout":"frase","icon":"alerta","title":"Perfil parado passa ==insegurança.==","text":"E cliente inseguro **não chama no direct.**"},
+ {"layout":"mock","tag":"A virada","title":"Postagem frequente, [[com estratégia]] e cara de marca.","text":"Conteúdo que mostra o que você faz e chama para a conversa.","mock":{"type":"insta","title":"seunegocio"},"icon":"insta","note":"Você aprova o tom uma vez. A gente cuida do resto."},
+ {"layout":"bento","title":"O que a gente [[faz por você]]","items":[{"icon":"rocket","title":"Planejamento","text":"O que postar e quando."},{"icon":"marca","title":"Artes e vídeos","text":"Com a identidade da sua marca."},{"icon":"chat","title":"Chamada pro direct","text":"Todo post leva à conversa."},{"icon":"chart","title":"Ajuste por resultado","text":"Mais do que funciona."}]},
+ {"layout":"personagem","mascote":"mascote-celular","tag":"Sua vez","title":"Quer seu Instagram [[trazendo cliente?]]","text":"A gente cuida dele para você focar no negócio.","cta":{"kw":"INSTA","text":"Comente e a gente te chama"},"mascH":700}]},
+{"id":"1204-story-agora","kind":"story","slides":[
+ {"layout":"fotocard","img":"foto-celular-rua","badge":"Post novo","icon":"insta","tag":"Acabou de sair","title":"Instagram parado [[afasta cliente.]]","text":"Corre no feed e veja **o que o cliente pensa** quando vê um perfil parado.","cta":{"kw":"INSTA","text":"Responde esse story com INSTA"},"photoH":820}]},
+{"id":"1204-story-extra","kind":"story","slides":[
+ {"layout":"pergunta","theme":"light","tag":"Pergunta rápida","title":"Seu último post foi [[há quanto tempo?]]","options":["Essa semana","Esse mês","Nem lembro"],"hint":"Responde esse story com A, B ou C"}]}
+]}
