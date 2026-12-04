@@ -1,0 +1,1 @@
+{"name":"launcher-media","private":true,"type":"module","dependencies":{"satori":"^0.63.2","sharp":"^0.35.5","@fontsource/sora":"^5.3.0","@fontsource/inter":"^5.3.0"}}

@@ -1,0 +1,812 @@
+{
+"folder": "w49",
+"items": [
+{
+"id": "1204-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-apontando",
+"tag": "Raio-X digital grátis",
+"title": "Seu negócio está [[perdendo cliente?]]",
+"text": "A gente analisa seu **Google, Instagram e site** e te mostra o que arrumar primeiro.",
+"cta": {
+"kw": "RAIO-X",
+"text": "Responde esse story com RAIO-X"
+},
+"mascH": 820
+}
+]
+},
+{
+"id": "1205-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "pergunta",
+"theme": "light",
+"tag": "Pergunta rápida",
+"title": "Hoje, onde seu cliente [[te encontra?]]",
+"options": [
+"Só no Instagram",
+"No Google também",
+"Tenho site ou loja"
+],
+"hint": "Responde esse story com A, B ou C"
+}
+]
+},
+{
+"id": "1205-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-loja-noite",
+"tag": "Raio-X digital grátis",
+"title": "Seu cliente procurou. [[Achou o concorrente.]]",
+"text": "A gente mostra onde você está perdendo venda. De graça.",
+"cta": {
+"kw": "RAIO-X",
+"text": "Comente e a gente te chama no direct"
+}
+}
+]
+},
+{
+"id": "1205-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "fotocard",
+"img": "foto-celular-rua",
+"badge": "Post novo",
+"icon": "google",
+"tag": "Hoje no feed",
+"title": "Ele procurou. [[Achou o concorrente.]]",
+"text": "Descubra onde o seu negócio some no caminho do cliente.",
+"cta": {
+"kw": "RAIO-X",
+"text": "Responde esse story com RAIO-X"
+},
+"photoH": 820
+}
+]
+},
+{
+"id": "1206-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "capa",
+"tag": "Teste de 10 segundos",
+"title": "Pesquisa o nome do seu negócio [[no Google.]]",
+"text": "Aparece horário certo, foto e avaliação?",
+"mock": {
+"type": "google",
+"query": "seu negócio perto de mim",
+"sub": "Aberto agora"
+}
+}
+]
+},
+{
+"id": "1206-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-celular-rua",
+"tag": "Google",
+"title": "Quem não aparece no Google [[não existe.]]",
+"text": "Pelo menos para quem está procurando agora."
+},
+{
+"num": "01",
+"icon": "google",
+"title": "O cliente pesquisa [[perto de mim.]]",
+"text": "Na hora da necessidade, ele abre o Google, não o Instagram.",
+"card": {
+"label": "O problema",
+"text": "Se o seu perfil não aparece, **o concorrente aparece no seu lugar.**"
+}
+},
+{
+"layout": "mock",
+"tag": "O que ele vê",
+"title": "Horário, fotos, avaliações e [[como chegar.]]",
+"text": "Tudo antes de falar com você.",
+"mock": {
+"type": "google",
+"query": "loja perto de mim",
+"sub": "Aberto agora"
+},
+"icon": "star",
+"note": "Perfil incompleto passa insegurança."
+},
+{
+"layout": "frase",
+"icon": "alerta",
+"title": "Horário errado no Google ==perde venda.==",
+"text": "O cliente vai até a porta, encontra fechado e **não volta.**"
+},
+{
+"layout": "bento",
+"title": "O que a gente [[arruma pra você]]",
+"items": [
+{
+"icon": "google",
+"title": "Perfil completo",
+"text": "Dados, fotos e horário certos."
+},
+{
+"icon": "star",
+"title": "Avaliações",
+"text": "Pedir e responder do jeito certo."
+},
+{
+"icon": "site",
+"title": "Site ligado",
+"text": "Botão que leva para o seu site."
+},
+{
+"icon": "chat",
+"title": "WhatsApp",
+"text": "Um toque e o cliente te chama."
+}
+]
+},
+{
+"layout": "personagem",
+"mascote": "mascote-apontando",
+"tag": "Raio-X grátis",
+"title": "Quer saber como você [[aparece hoje?]]",
+"text": "A gente olha seu Google e te mostra o que arrumar.",
+"cta": {
+"kw": "GOOGLE",
+"text": "Comente e a gente te chama"
+},
+"mascH": 700
+}
+]
+},
+{
+"id": "1206-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-celular",
+"theme": "light",
+"tag": "Post novo no perfil",
+"title": "Quem não aparece no Google [[não existe.]]",
+"text": "Vai lá no feed e confere o que **o seu cliente vê.**",
+"cta": {
+"kw": "GOOGLE",
+"text": "Responde esse story com GOOGLE"
+},
+"mascH": 820
+}
+]
+},
+{
+"id": "1207-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "pergunta",
+"tag": "Seja sincero",
+"title": "Mensagem que chega [[às 23h...]]",
+"options": [
+"Respondo na hora",
+"Só no outro dia",
+"Às vezes nem vejo"
+],
+"hint": "Responde esse story com A, B ou C"
+}
+]
+},
+{
+"id": "1207-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "robo-ia",
+"tag": "Atendimento com IA",
+"title": "Você está perdendo venda [[enquanto dorme.]]",
+"text": "E nem percebe. Arrasta e veja onde."
+},
+{
+"num": "01",
+"icon": "clock",
+"title": "O cliente pergunta às 23h. [[Você responde às 9h.]]",
+"text": "Nesse intervalo, **ele já comprou de quem respondeu primeiro.**"
+},
+{
+"layout": "mock",
+"tag": "A virada",
+"title": "A IA responde [[na hora,]] com as informações do seu negócio.",
+"text": "Preço, prazo, horário e como comprar.",
+"mock": {
+"type": "chat",
+"msgs": [
+[
+"in",
+"Tem no tamanho 38?"
+],
+[
+"out",
+"Tem sim! Quer que eu separe?"
+],
+[
+"in",
+"Quero!"
+],
+[
+"out",
+"Pronto. Te mando o link do pagamento."
+]
+]
+},
+"icon": "ia",
+"note": "Casos delicados passam para você."
+},
+{
+"layout": "bento",
+"title": "O que muda [[no seu dia a dia]]",
+"items": [
+{
+"icon": "clock",
+"title": "Resposta 24h",
+"text": "Sem deixar ninguém no vácuo."
+},
+{
+"icon": "chat",
+"title": "Menos mensagem repetida",
+"text": "A IA tira as dúvidas comuns."
+},
+{
+"icon": "usuario",
+"title": "Você foca em vender",
+"text": "Recebe o cliente pronto."
+},
+{
+"icon": "chart",
+"title": "Nada se perde",
+"text": "Toda conversa fica registrada."
+}
+]
+},
+{
+"layout": "frase",
+"icon": "alerta",
+"title": "Mensagem automática ==não é== atendimento.",
+"text": "“Já te respondo” só avisa que **alguém vai responder depois.**"
+},
+{
+"layout": "personagem",
+"mascote": "mascote-celular",
+"tag": "Sua vez",
+"title": "Quer ver isso [[no seu WhatsApp?]]",
+"text": "A gente mostra como ficaria no seu negócio.",
+"cta": {
+"kw": "IA",
+"text": "Comente e a gente te chama"
+},
+"mascH": 700
+}
+]
+},
+{
+"id": "1207-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "capa",
+"theme": "light",
+"tag": "Post novo no perfil",
+"title": "Você está perdendo venda [[enquanto dorme.]]",
+"mock": {
+"type": "chat",
+"msgs": [
+[
+"in",
+"Ainda tá aberto?"
+],
+[
+"out",
+"Sim! Posso te ajudar?"
+]
+]
+},
+"cta": {
+"kw": "IA",
+"text": "Responde esse story com IA"
+}
+}
+]
+},
+{
+"id": "1208-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "fotocard",
+"img": "foto-flatlay",
+"badge": "Bastidor",
+"icon": "loja",
+"tag": "Hoje tem case",
+"title": "Como fica uma marca [[do zero ao online?]]",
+"text": "Às 12h a gente mostra o que fez na **Casa da Vovó.**",
+"photoH": 860
+}
+]
+},
+{
+"id": "1208-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-empreendedora",
+"tag": "Case Launcher",
+"title": "Casa da Vovó: [[do balcão para o online.]]",
+"text": "Arrasta e veja o que a gente entregou."
+},
+{
+"num": "01",
+"icon": "marca",
+"title": "Primeiro, [[a marca.]]",
+"text": "Uma identidade que passa confiança em qualquer lugar: embalagem, perfil e loja.",
+"card": {
+"label": "Por que importa",
+"text": "Cliente compra de quem **parece profissional.**"
+}
+},
+{
+"layout": "mock",
+"tag": "Depois",
+"title": "A loja virtual [[aberta o tempo todo.]]",
+"text": "Catálogo, carrinho e pagamento online.",
+"mock": {
+"type": "loja",
+"title": "Casa da Vovó"
+},
+"icon": "loja",
+"note": "Pedido chega mesmo fora do horário."
+},
+{
+"layout": "case",
+"tag": "O que entregamos",
+"title": "Tudo conectado [[num lugar só.]]",
+"text": "Marca, loja e presença digital falando a mesma língua.",
+"chips": [
+"Branding",
+"Loja virtual",
+"Presença digital"
+]
+},
+{
+"layout": "personagem",
+"mascote": "mascote-comemorando",
+"tag": "Sua vez",
+"title": "Quer o seu negócio [[assim também?]]",
+"text": "A gente cuida de tudo com você, do zero ao online.",
+"cta": {
+"kw": "LOJA",
+"text": "Comente e a gente te chama"
+},
+"mascH": 700
+}
+]
+},
+{
+"id": "1208-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-positivo",
+"tag": "Case Casa da Vovó",
+"title": "Do balcão [[para o online.]]",
+"text": "Branding, loja virtual e presença digital. **O post completo está no feed.**",
+"cta": {
+"kw": "LOJA",
+"text": "Responde esse story com LOJA"
+},
+"mascH": 820
+}
+]
+},
+{
+"id": "1209-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-duvida",
+"theme": "light",
+"tag": "Pergunta do dia",
+"title": "Seu site [[traz cliente]] ou só existe?",
+"text": "Responde com **SIM** ou **NÃO SEI.** A gente te ajuda a descobrir.",
+"mascH": 820
+}
+]
+},
+{
+"id": "1209-reel",
+"kind": "story",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-notebook",
+"tag": "Site",
+"title": "3 sinais de que seu site [[espanta cliente.]]",
+"text": "O terceiro é o mais comum."
+},
+{
+"num": "01",
+"icon": "clock",
+"title": "Demora para [[abrir.]]",
+"text": "No celular, o cliente não espera. **Ele volta e clica no próximo.**",
+"size": 120,
+"bg": "fundo-story"
+},
+{
+"num": "02",
+"icon": "site",
+"title": "Não diz [[o que você faz.]]",
+"text": "Se ele precisa procurar, **ele desiste.**",
+"size": 120,
+"bg": "fundo-story"
+},
+{
+"num": "03",
+"icon": "chat",
+"title": "Não tem como [[te chamar.]]",
+"text": "Sem botão de WhatsApp visível, **a conversa nunca começa.**",
+"size": 120,
+"bg": "fundo-story"
+},
+{
+"layout": "mock",
+"title": "Site que vende é [[simples,]] rápido e chama para a ação.",
+"mock": {
+"type": "site",
+"headline": "Seu negócio aqui",
+"button": "Falar no WhatsApp"
+},
+"icon": "rocket"
+},
+{
+"layout": "personagem",
+"mascote": "mascote-apontando",
+"tag": "Raio-X grátis",
+"title": "Quer que a gente [[olhe o seu?]]",
+"text": "A gente analisa e te diz o que mudar.",
+"cta": {
+"kw": "SITE",
+"text": "Comente SITE"
+},
+"mascH": 820
+}
+]
+},
+{
+"id": "1209-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "fotocard",
+"img": "foto-notebook",
+"badge": "Reel novo",
+"icon": "site",
+"tag": "Hoje no perfil",
+"title": "3 sinais de que seu site [[espanta cliente.]]",
+"text": "Assiste lá e confere se o seu passa no teste.",
+"cta": {
+"kw": "SITE",
+"text": "Responde esse story com SITE"
+},
+"photoH": 820
+}
+]
+},
+{
+"id": "1210-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "frase",
+"bg": "fundo-story",
+"icon": "clock",
+"title": "Faltam 15 dias [[para o Natal.]]",
+"text": "Seu cliente já está procurando presente. **Ele te encontra online?**"
+}
+]
+},
+{
+"id": "1210-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-celular",
+"tag": "Natal",
+"title": "Seu cliente já está [[procurando presente.]]",
+"text": "Se ele não te acha no celular, **compra de quem aparece.** A gente te ajuda a estar lá.",
+"cta": {
+"kw": "LOJA",
+"text": "Comente e a gente te chama"
+},
+"mascH": 740
+}
+]
+},
+{
+"id": "1210-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "mock",
+"theme": "light",
+"tag": "Natal",
+"title": "Sua vitrine [[aberta 24h]] até a véspera.",
+"text": "Loja virtual com pagamento online e entrega combinada.",
+"mock": {
+"type": "loja",
+"title": "Sua loja"
+},
+"cta": {
+"kw": "LOJA",
+"text": "Responde esse story com LOJA"
+}
+}
+]
+},
+{
+"id": "1211-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "pergunta",
+"tag": "Enquete",
+"title": "Seu site foi feito [[há quanto tempo?]]",
+"options": [
+"Menos de 1 ano",
+"Mais de 3 anos",
+"Não tenho site"
+],
+"hint": "Responde esse story com A, B ou C"
+}
+]
+},
+{
+"id": "1211-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-notebook",
+"tag": "Site",
+"title": "Site bonito [[não basta.]]",
+"text": "O que faz um site vender de verdade."
+},
+{
+"layout": "frase",
+"icon": "alerta",
+"title": "Site que ninguém acha ==não vende.==",
+"text": "Bonito e invisível dá no mesmo que **não ter site.**"
+},
+{
+"num": "01",
+"icon": "site",
+"title": "Fala [[em 5 segundos]] o que você faz.",
+"text": "Título claro, sem enrolação.",
+"card": {
+"label": "Como resolver",
+"text": "O que você vende, para quem e **onde atende.**"
+}
+},
+{
+"layout": "mock",
+"tag": "02",
+"title": "Botão de WhatsApp [[sempre à vista.]]",
+"text": "Um toque e o cliente está falando com você.",
+"mock": {
+"type": "site",
+"headline": "Atendimento rápido",
+"button": "Chamar no WhatsApp"
+},
+"icon": "chat"
+},
+{
+"layout": "bento",
+"title": "E ainda [[por trás da tela]]",
+"items": [
+{
+"icon": "rocket",
+"title": "Rápido no celular",
+"text": "Abre antes do cliente desistir."
+},
+{
+"icon": "google",
+"title": "Achado no Google",
+"text": "Aparece para quem procura."
+},
+{
+"icon": "chart",
+"title": "Medido",
+"text": "Você sabe de onde vem o cliente."
+},
+{
+"icon": "check",
+"title": "Fácil de atualizar",
+"text": "Preço e foto sempre em dia."
+}
+]
+},
+{
+"layout": "personagem",
+"mascote": "mascote-apontando",
+"tag": "Sua vez",
+"title": "Quer um site que [[traga cliente?]]",
+"text": "A gente faz com você, do texto ao ar.",
+"cta": {
+"kw": "SITE",
+"text": "Comente e a gente te chama"
+},
+"mascH": 700
+}
+]
+},
+{
+"id": "1211-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "personagem",
+"mascote": "mascote-positivo",
+"theme": "light",
+"tag": "Post novo no perfil",
+"title": "Site bonito [[não basta.]]",
+"text": "Vê lá no feed o que faz um site **vender de verdade.**",
+"cta": {
+"kw": "SITE",
+"text": "Responde esse story com SITE"
+},
+"mascH": 820
+}
+]
+},
+{
+"id": "1212-story-manha",
+"kind": "story",
+"slides": [
+{
+"layout": "capa",
+"tag": "Bom dia",
+"title": "Você cuida do negócio. [[A gente cuida do digital.]]",
+"mock": {
+"type": "insta",
+"title": "seunegocio"
+}
+}
+]
+},
+{
+"id": "1212-feed",
+"kind": "post",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-oficina",
+"tag": "Launcher",
+"title": "Seu negócio no digital, [[sem dor de cabeça.]]",
+"text": "Arrasta e veja tudo o que a gente faz por você."
+},
+{
+"layout": "bento",
+"title": "Para [[vender mais]]",
+"items": [
+{
+"icon": "site",
+"title": "Sites",
+"text": "Que explicam e trazem cliente."
+},
+{
+"icon": "loja",
+"title": "Lojas virtuais",
+"text": "Vendendo 24h com pagamento online."
+},
+{
+"icon": "dinheiro",
+"title": "Marketplaces",
+"text": "Seus produtos onde o cliente busca."
+},
+{
+"icon": "google",
+"title": "Google",
+"text": "Perfil completo e bem avaliado."
+}
+]
+},
+{
+"layout": "bento",
+"title": "Para [[atender melhor]]",
+"items": [
+{
+"icon": "ia",
+"title": "IA no WhatsApp",
+"text": "Responde na hora, todo dia."
+},
+{
+"icon": "insta",
+"title": "Social media",
+"text": "Instagram ativo e com estratégia."
+},
+{
+"icon": "marca",
+"title": "Branding",
+"text": "Marca que passa confiança."
+},
+{
+"icon": "usuario",
+"title": "Consultoria",
+"text": "O próximo passo certo."
+}
+]
+},
+{
+"layout": "case",
+"tag": "Quem já confiou",
+"title": "Negócios reais, [[entregas reais.]]",
+"text": "Casa da Vovó, Glamour Shoes e WM Bike e Moto.",
+"chips": [
+"Branding",
+"Loja virtual",
+"Marketplaces",
+"Presença digital"
+]
+},
+{
+"layout": "frase",
+"icon": "usuario",
+"title": "Você não precisa [[entender de tecnologia.]]",
+"text": "Só precisa de **quem entenda por você.**"
+},
+{
+"layout": "personagem",
+"mascote": "mascote-comemorando",
+"tag": "Comece pelo Raio-X",
+"title": "Vamos ver o que o seu negócio [[precisa?]]",
+"text": "Análise grátis do seu Google, Instagram e site.",
+"cta": {
+"kw": "QUERO",
+"text": "Comente e a gente te chama"
+},
+"mascH": 700
+}
+]
+},
+{
+"id": "1212-story-noite",
+"kind": "story",
+"slides": [
+{
+"layout": "foto",
+"img": "foto-empreendedora",
+"tag": "Raio-X digital grátis",
+"title": "Comece pelo [[Raio-X.]]",
+"text": "A gente analisa seu Google, Instagram e site e te diz o próximo passo.",
+"cta": {
+"kw": "QUERO",
+"text": "Responde esse story com QUERO"
+}
+}
+]
+}
+]
+}
